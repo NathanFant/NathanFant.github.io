@@ -54,16 +54,18 @@
     "githubUrl": "https://github.com/NathanFant/life_coach"
   },
   {
-    "repo": "trades-io",
-    "name": "Trades.io",
-    "subtitle": "Job marketplace · Hack Reactor capstone",
-    "description": "A marketplace connecting people who need work done with people who can do it. I led the team at Hack Reactor in 2025 and worked mainly on the FastAPI backend, data models and Docker setup.",
+    "repo": "kindred",
+    "name": "Kindred",
+    "subtitle": "Explainable local business matching",
+    "description": "A web app that matches local businesses to a user's preferences and explains each result. It has a deterministic matching engine, tests, CI and a Vercel demo setup that uses fictional seed businesses.",
     "tags": [
-      "React",
+      "Python",
       "FastAPI",
-      "PostgreSQL",
-      "Docker"
+      "TypeScript",
+      "React",
+      "PostgreSQL"
     ],
-    "githubUrl": "https://github.com/NathanFant/trades-io"
+    "githubUrl": "https://github.com/NathanFant/kindred",
+    "liveUrl": "https://kindred-gamma-pink.vercel.app"
   }
 ]
