@@ -13,6 +13,7 @@ const systems = [
   },
   {
     name: "Pricing and operations",
+    demo: "/demo/phone-pricing",
     status: "Jan 2026 – Dec 2026",
     description: "The tools behind quoting and paperwork for a 2-person crew that served 30+ customers in 2026.",
     bullets: [
