@@ -3,7 +3,7 @@ const systems = [
     name: "AI lead agent",
     demos: [["Try the demo", "/demo/lead-agent"]],
     status: "Went live December 2026",
-    description: "Turns each new lead into a priced briefing in Discord, where my partner and I worked.",
+    description: "Turns each new lead into a priced briefing in Discord, where my teammate and I worked.",
     bullets: [
       "Looks up the lot in state parcel records, works out drive time and fuel, and runs our pricing engine for an estimate",
       "The model never does the math. Prices and distances come from code it calls, and tests check the pricing code",
