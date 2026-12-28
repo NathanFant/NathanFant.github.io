@@ -1,0 +1,44 @@
+[
+  {
+    "repo": "kindred",
+    "name": "Kindred",
+    "subtitle": "Local business matching · Live demo",
+    "description": "Matches people with local businesses based on what each business discloses about itself. The same inputs always give the same ranking, and every result shows why it matched. The demo uses invented businesses.",
+    "tags": [
+      "Python",
+      "FastAPI",
+      "React",
+      "TypeScript",
+      "PostgreSQL"
+    ],
+    "githubUrl": "https://github.com/NathanFant/kindred",
+    "liveUrl": "https://kindred-gamma-pink.vercel.app"
+  },
+  {
+    "repo": "palworld-infrastructure",
+    "name": "Palworld Infrastructure",
+    "subtitle": "Game server operations",
+    "description": "A cloud-hosted game server for a small group of friends, run from Discord. Covers provisioning, start and stop commands, idle shutdown, backup and restore scripts, and written records of why each big choice was made.",
+    "tags": [
+      "TypeScript",
+      "Docker",
+      "Terraform",
+      "Discord API",
+      "GitHub Actions"
+    ],
+    "githubUrl": "https://github.com/NathanFant/palworld-infrastructure"
+  },
+  {
+    "repo": "trades-io",
+    "name": "Trades.io",
+    "subtitle": "Job marketplace · Hack Reactor capstone",
+    "description": "A marketplace connecting people who need work done with people who can do it. I led the team at Hack Reactor in 2025 and worked mainly on the FastAPI backend, data models and Docker setup.",
+    "tags": [
+      "React",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "githubUrl": "https://github.com/NathanFant/trades-io"
+  }
+]
