@@ -33,7 +33,10 @@ export default function Work() {
       <p className="text-muted -mt-6 mb-10 max-w-xl leading-relaxed text-sm">
         I founded and ran Terrabyte from January to December 2026. It was a services company, and I designed the
         business-systems and automation platform behind it. I made the product decisions and directed AI coding tools
-        to build the software. The code is private because it holds customer data.
+        to build the software. The public code is a cleaned copy, with no customer data and made-up cost numbers.
+      </p>
+      <p className="-mt-6 mb-10">
+        <a href="https://github.com/NathanFant/terrabyte-code" target="_blank" rel="noopener noreferrer" className="link font-mono text-sm">View the Terrabyte code &rarr;</a>
       </p>
       <div className="space-y-8">
         {systems.map((s) => (
