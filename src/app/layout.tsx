@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: title,
     description,
-    url: "https://nathanfant.vercel.app",
+    url: "https://nathanfant.github.io",
     siteName: "Nathan Fant",
   },
 };
