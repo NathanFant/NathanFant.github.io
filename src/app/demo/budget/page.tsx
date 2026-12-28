@@ -1,31 +1,40 @@
 import type { Metadata } from "next";
-import BudgetDemo from "./BudgetDemo";
+import AppFrame from "./AppFrame";
 
 export const metadata: Metadata = {
   title: "Budget Dashboard demo | Nathan Fant",
-  description: "See the duplicate charges bug in Nathan Fant's budget app and how it was fixed, with made-up charges.",
+  description: "Use Nathan Fant's budget app with a made-up household: cash runway, spending, bills, debts and net worth.",
 };
 
 export default function Page() {
   return (
-    <main className="max-w-3xl mx-auto px-6 py-14">
+    <main className="max-w-6xl mx-auto px-4 sm:px-6 py-14">
       <a href="/#projects" className="link font-mono text-sm">&larr; back to portfolio</a>
-      <h1 className="text-3xl font-semibold text-text mt-8 mb-3">The month that doubled</h1>
-      <p className="text-muted leading-relaxed mb-4 max-w-xl">
-        My budget app said I had spent about twice what I expected in one month. I knew I hadn&apos;t made or spent that
-        much, so I had Claude audit the data and find out if the number was right. It wasn&apos;t.
+      <h1 className="text-3xl font-semibold text-text mt-8 mb-3">Budget Dashboard</h1>
+      <p className="text-muted leading-relaxed mb-4 max-w-2xl">
+        It shows how long my money lasts, what&apos;s coming up, where it went, and what I can afford to pay or spend.
       </p>
-      <p className="text-sm text-muted leading-relaxed mb-10 max-w-xl border-l-2 border-border pl-4">
-        This is a demo of that one bug. The charges are made up, and it isn&apos;t connected to a bank or to my real app.
+      <p className="text-sm text-muted leading-relaxed mb-8 max-w-2xl border-l-2 border-border pl-4">
+        These are the real app&apos;s screens with a made-up household. There is no bank connection or server behind
+        them. The AI answers are written in advance, and your changes disappear when you reload.
       </p>
-      <BudgetDemo />
-      <section className="mt-12">
-        <h2 className="text-xl font-semibold text-text mb-4">What happened</h2>
+      <AppFrame />
+      <section className="mt-12 max-w-2xl">
+        <h2 className="text-xl font-semibold text-text mb-4">Try these</h2>
         <ul className="space-y-3 text-sm text-muted leading-relaxed list-disc pl-5">
-          <li><strong className="text-text">The cause.</strong> Linking the same bank a second time brought the same charges in again under new IDs.</li>
-          <li><strong className="text-text">My part.</strong> I noticed the number couldn&apos;t be right, asked for an audit, and told Claude to fix it so it wouldn&apos;t happen to anyone else using the app.</li>
-          <li><strong className="text-text">Claude&apos;s part.</strong> It searched the data, found the cause, and wrote the fix and its tests.</li>
+          <li>In the receipt view, press a tile and it prints.</li>
+          <li>In the classic view, change what an account is for and see how many days of cash are left.</li>
+          <li>Work out what can be paid now, or edit the budget.</li>
         </ul>
+        <h2 className="text-xl font-semibold text-text mt-10 mb-4">The bug I caught</h2>
+        <p className="text-sm text-muted leading-relaxed mb-3">
+          One month the app said I had spent about twice what I expected. I knew I hadn&apos;t made or spent that much, so
+          I had Claude audit the data. Linking a bank a second time had brought the same charges in again under new IDs.
+        </p>
+        <p className="text-sm text-muted leading-relaxed">
+          I told Claude to fix it so it wouldn&apos;t happen to anyone else using the app. Claude found the cause and wrote
+          the fix and its tests. Press &ldquo;Bring back the bug&rdquo; above to see what it looked like.
+        </p>
       </section>
     </main>
   );

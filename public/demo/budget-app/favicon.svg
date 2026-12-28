@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Budget">
+  <!--
+    Drawn rather than generated, and an SVG rather than an .ico, so the repo
+    carries 1 KB of text instead of a binary nobody can diff. A solid plate
+    behind the bars means it stays legible on a light or a dark browser tab
+    instead of vanishing into one of them.
+  -->
+  <rect width="32" height="32" rx="7" fill="#0f766e"/>
+  <!-- Three ascending bars: reads as "chart" at 16px, where detail is lost. -->
+  <rect x="7"  y="18" width="4.5" height="7"  rx="1.5" fill="#99f6e4"/>
+  <rect x="13.75" y="13" width="4.5" height="12" rx="1.5" fill="#5eead4"/>
+  <rect x="20.5" y="7"  width="4.5" height="18" rx="1.5" fill="#f0fdfa"/>
+</svg>
