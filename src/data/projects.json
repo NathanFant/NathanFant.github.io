@@ -29,6 +29,32 @@
     "githubUrl": "https://github.com/NathanFant/palworld-infrastructure"
   },
   {
+    "repo": "disclaude",
+    "name": "DisClaude",
+    "subtitle": "Claude-powered Discord bot",
+    "description": "A Discord bot that brings Claude into chat, made to introduce friends to AI. It has slash commands, per-channel conversation memory, rate limiting and Hypixel SkyBlock lookups.",
+    "tags": [
+      "Python",
+      "Claude API",
+      "Discord API"
+    ],
+    "githubUrl": "https://github.com/NathanFant/disclaude"
+  },
+  {
+    "repo": "figgleBOTtom",
+    "name": "figgleBOTtom",
+    "subtitle": "Game server status bot",
+    "description": "A Discord bot for ROB RUN server population, uptime and wipe countdowns, with reminders and a next-server estimate. Designed to run on Vercel with Redis caching. It uses mock data while access to the live source is pending.",
+    "tags": [
+      "Python",
+      "FastAPI",
+      "Redis",
+      "Discord API",
+      "Vercel"
+    ],
+    "githubUrl": "https://github.com/NathanFant/figgleBOTtom"
+  },
+  {
     "repo": "trades-io",
     "name": "Trades.io",
     "subtitle": "Job marketplace · Hack Reactor capstone",
