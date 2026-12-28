@@ -15,6 +15,7 @@ const ExternalLinkIcon = () => (
 type Project = {
   name: string;
   liveUrl?: string;
+  demoUrl?: string;
   githubUrl?: string;
   subtitle: string;
   description: string;
@@ -24,9 +25,10 @@ type Project = {
 const projects: Project[] = [
   {
     name: "Budget Dashboard",
+    demoUrl: "/demo/budget",
     subtitle: "Personal finance · Private",
     description:
-      "Pulls my accounts from several banks through the Plaid API and shows them in one place. When re-linking a bank created duplicate transactions, I traced the cause and fixed it. It has 319 tests. The code and site are private because they hold my real finances.",
+      "Pulls my accounts from several banks through the Plaid API and shows them in one place. When a month's spending looked about twice as high as it should, I had Claude audit it. Linking a bank again had duplicated charges, so I had it fixed for good. It has 319 tests. The code and site are private because they hold my real finances.",
     tags: ["Python", "FastAPI", "PostgreSQL", "Plaid API"],
   },
   // Ranked by an AI agent when the public repos change.
@@ -74,6 +76,9 @@ export default function Projects() {
             </div>
             <p className="font-mono text-xs text-muted mb-3">{p.subtitle}</p>
             <p className="text-sm text-muted leading-relaxed mb-4 flex-1">{p.description}</p>
+            {(p.demoUrl || p.liveUrl) && (
+              <a href={p.demoUrl ?? p.liveUrl} className="link font-mono text-sm mb-4">Try the demo &rarr;</a>
+            )}
             <div className="flex flex-wrap gap-2 mt-auto">
               {p.tags.map((t) => <span key={t} className="tag">{t}</span>)}
             </div>

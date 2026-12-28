@@ -19,7 +19,7 @@ const systems = [
     bullets: [
       "Pricing on site: I gave Claude measurements from my phone, it ran the pricing engine remotely and sent back a price",
       "Website estimate requests become structured leads and draft replies. A person reviews every draft before it goes out",
-      "Receipt photos are read, the arithmetic is checked, and each one is filed to a job",
+      "Receipt photos are read and the arithmetic is checked. Claude helps match them to jobs, and unclear ones wait for me",
     ],
     tags: ["Python", "Claude API", "Linux", "systemd"],
   },
