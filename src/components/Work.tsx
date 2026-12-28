@@ -1,7 +1,7 @@
 const systems = [
   {
     name: "AI lead agent",
-    demo: "/demo/lead-agent",
+    demos: [["Try the demo", "/demo/lead-agent"]],
     status: "Went live December 2026",
     description: "Turns each new lead into a priced briefing in Discord, where my partner and I worked.",
     bullets: [
@@ -13,7 +13,7 @@ const systems = [
   },
   {
     name: "Pricing and operations",
-    demo: "/demo/phone-pricing",
+    demos: [["Try phone pricing", "/demo/phone-pricing"], ["Try the paperwork", "/demo/paperwork"], ["Try supply receipts", "/demo/receipts"]],
     status: "Jan 2026 – Dec 2026",
     description: "The tools behind quoting and paperwork for a 2-person crew that served 30+ customers in 2026.",
     bullets: [
@@ -43,9 +43,11 @@ export default function Work() {
               <span className="font-mono text-xs text-muted sm:whitespace-nowrap sm:pt-1">{s.status}</span>
             </div>
             <p className="text-sm text-muted leading-relaxed mb-4">{s.description}</p>
-            {s.demo && (
-              <a href={s.demo} className="link inline-block font-mono text-sm mb-4">Try the demo &rarr;</a>
-            )}
+            <p className="flex flex-wrap gap-x-6 gap-y-2 mb-4">
+              {s.demos.map(([label, href]) => (
+                <a key={href} href={href} className="link font-mono text-sm">{label} &rarr;</a>
+              ))}
+            </p>
             <ul className="space-y-2 mb-5">
               {s.bullets.map((b) => (
                 <li key={b} className="flex gap-3 text-sm text-muted leading-relaxed">
