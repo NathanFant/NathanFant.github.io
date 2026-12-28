@@ -1,20 +1,5 @@
 [
   {
-    "repo": "kindred",
-    "name": "Kindred",
-    "subtitle": "Local business matching · Live demo",
-    "description": "Matches people with local businesses based on what each business discloses about itself. The same inputs always give the same ranking, and every result shows why it matched. The demo uses invented businesses.",
-    "tags": [
-      "Python",
-      "FastAPI",
-      "React",
-      "TypeScript",
-      "PostgreSQL"
-    ],
-    "githubUrl": "https://github.com/NathanFant/kindred",
-    "liveUrl": "https://kindred-gamma-pink.vercel.app"
-  },
-  {
     "repo": "palworld-infrastructure",
     "name": "Palworld Infrastructure",
     "subtitle": "Game server operations",
@@ -53,6 +38,20 @@
       "Vercel"
     ],
     "githubUrl": "https://github.com/NathanFant/figgleBOTtom"
+  },
+  {
+    "repo": "life_coach",
+    "name": "AI Life Coach",
+    "subtitle": "Coaching app in progress",
+    "description": "A work-in-progress coaching app with a FastAPI backend and Next.js web client. The codebase is organized around conversation memory, coaching logic, safety checks and access to multiple model providers.",
+    "tags": [
+      "Python",
+      "FastAPI",
+      "TypeScript",
+      "Next.js",
+      "PostgreSQL"
+    ],
+    "githubUrl": "https://github.com/NathanFant/life_coach"
   },
   {
     "repo": "trades-io",
