@@ -2,6 +2,7 @@ const contributions = [
   {
     repo: "Cosmos",
     url: "https://github.com/Cosmos-Find-me/cosmos-find-me",
+    linkText: "View the repo",
     period: "2026",
     description: "Career exploration platform · Next.js 15 / TypeScript / Supabase",
     bullets: [
@@ -14,6 +15,7 @@ const contributions = [
   {
     repo: "OpenClaw",
     url: "https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3ANathanFant",
+    linkText: "View my pull requests",
     period: "Feb 2026",
     description: "Personal AI assistant · TypeScript / Node.js",
     bullets: [
@@ -35,12 +37,11 @@ export default function OSS() {
         {contributions.map((c) => (
           <div key={c.repo} className="card">
             <div className="flex items-start justify-between gap-4 mb-1">
-              <a href={c.url} target="_blank" rel="noopener" className="text-lg font-semibold text-text hover:text-accent transition-colors">
-                {c.repo}
-              </a>
+              <h3 className="text-lg font-semibold text-text">{c.repo}</h3>
               <span className="font-mono text-xs text-muted whitespace-nowrap pt-1">{c.period}</span>
             </div>
             <p className="font-mono text-xs text-muted mb-4">{c.description}</p>
+            <a href={c.url} target="_blank" rel="noopener" className="link inline-block font-mono text-sm mb-4">{c.linkText} &rarr;</a>
             <ul className="space-y-2 mb-5">
               {c.bullets.map((b, i) => (
                 <li key={i} className="flex gap-3 text-sm text-muted leading-relaxed">
