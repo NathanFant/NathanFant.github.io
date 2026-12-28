@@ -10,75 +10,84 @@ const ExternalLinkIcon = () => (
   </svg>
 );
 
-const projects = [
+type Project = {
+  name: string;
+  liveUrl?: string;
+  githubUrl?: string;
+  subtitle: string;
+  description: string;
+  tags: string[];
+};
+
+const projects: Project[] = [
   {
-    name: "CarCheck",
-    liveUrl: "https://carcheck-nathanfants-projects.vercel.app/",
-    githubUrl: "https://github.com/NathanFant/vehicle-information",
-    subtitle: "Vehicle history lookup · Live",
+    name: "Budget Dashboard",
+    subtitle: "Personal finance · Private",
     description:
-      "Look up ownership transfer history for any vehicle by VIN or license plate. Surfaces title changes and registration events via third-party data APIs. Expanding toward accident reports, title status, and full vehicle specs as additional API partnerships are established.",
-    role: "Personal project",
-    tags: ["Next.js", "Vehicle API", "VIN Lookup", "Vercel"],
+      "Pulls my accounts from several banks through the Plaid API and shows them in one place. When re-linking a bank created duplicate transactions, I traced the cause and fixed it. It has 319 tests. The code and site are private because they hold my real finances.",
+    tags: ["Python", "FastAPI", "PostgreSQL", "Plaid API"],
   },
   {
-    name: "Trading Bot",
-    liveUrl: "https://nathantrading.vercel.app",
-    githubUrl: "https://github.com/NathanFant/trading_bot",
-    subtitle: "Crypto trading automation · Live",
+    name: "Kindred",
+    liveUrl: "https://kindred-gamma-pink.vercel.app",
+    githubUrl: "https://github.com/NathanFant/kindred",
+    subtitle: "Local business matching · Live demo",
     description:
-      "Automated cryptocurrency trading bot with algorithmic signal generation. Executes trades based on configured strategies and market indicators, with a web dashboard to monitor positions, performance, and bot status.",
-    role: "Personal project",
-    tags: ["Python", "Crypto", "Algorithmic Trading", "Vercel"],
+      "Matches people with local businesses based on what each business discloses about itself. The same inputs always give the same ranking, and every result shows why it matched. The demo uses invented businesses.",
+    tags: ["Python", "FastAPI", "React", "TypeScript", "PostgreSQL"],
+  },
+  {
+    name: "Palworld Infrastructure",
+    githubUrl: "https://github.com/NathanFant/palworld-infrastructure",
+    subtitle: "Game server operations",
+    description:
+      "A cloud-hosted game server for a small group of friends, run from Discord. Covers provisioning, start and stop commands, idle shutdown, backup and restore scripts, and written records of why each big choice was made.",
+    tags: ["TypeScript", "Docker", "Terraform", "Discord API", "GitHub Actions"],
   },
   {
     name: "Trades.io",
     githubUrl: "https://github.com/NathanFant/trades-io",
-    subtitle: "Job marketplace MVP · Hack Reactor capstone",
+    subtitle: "Job marketplace · Hack Reactor capstone",
     description:
-      "Led a 4-person team from requirements through containerized production deployment. Built the FastAPI backend with authentication, email delivery, payment integration, and paginated search. CI/CD via GitHub Actions; Docker Compose for local and production environments.",
-    role: "Lead Developer (team of 4)",
-    tags: ["React", "FastAPI", "PostgreSQL", "Docker", "GitHub Actions"],
-  },
-  {
-    name: "SolCard",
-    githubUrl: "https://github.com/NathanFant/solcard",
-    subtitle: "Crypto-to-fiat payment engine",
-    description:
-      "Designed a JIT card authorization engine for crypto-to-fiat transactions. Card swipe triggers escrow authorization, Solana blockchain verification, and fiat settlement via Marqeta. Structured as a TypeScript monorepo with semantic versioning and automated CI/CD.",
-    role: "Personal project",
-    tags: ["TypeScript", "Solana RPC", "Stripe", "Marqeta", "Node.js"],
+      "A marketplace connecting people who need work done with people who can do it. I led the team at Hack Reactor in 2025 and worked mainly on the FastAPI backend, data models and Docker setup.",
+    tags: ["React", "FastAPI", "PostgreSQL", "Docker"],
   },
 ];
 
 export default function Projects() {
   return (
     <section id="projects" className="section border-t border-border">
-      <p className="section-label">// projects</p>
+      <p className="section-label">{"// projects"}</p>
       <h2 className="section-heading">Things I&apos;ve built</h2>
       <p className="text-muted -mt-6 mb-10 max-w-xl leading-relaxed text-sm">
-        Full-stack from database schema to production deployment.
+        I directed AI coding tools to build the first three. Trades.io was a bootcamp team project.
       </p>
       <div className="grid gap-6 sm:grid-cols-2">
         {projects.map((p) => (
           <div key={p.name} className="card flex flex-col">
             <div className="flex items-start justify-between gap-2 mb-1">
-              <a
-                href={p.liveUrl ?? p.githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-base font-semibold text-text hover:text-accent transition-colors"
-              >
-                {p.name}
-              </a>
+              <h3 className="text-base font-semibold text-text">
+                {p.liveUrl || p.githubUrl ? (
+                  <a
+                    href={p.liveUrl ?? p.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-accent transition-colors"
+                  >
+                    {p.name}
+                  </a>
+                ) : (
+                  p.name
+                )}
+              </h3>
               <div className="flex items-center gap-2 shrink-0 mt-1 text-muted">
                 {p.liveUrl && (
-                  <a href={p.liveUrl} target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors" aria-label="Live demo">
+                  <a href={p.liveUrl} target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors" aria-label={`${p.name} live demo`}>
                     <ExternalLinkIcon />
                   </a>
                 )}
                 {p.githubUrl && (
-                  <a href={p.githubUrl} target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors" aria-label="GitHub repo">
+                  <a href={p.githubUrl} target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors" aria-label={`${p.name} on GitHub`}>
                     <GitHubIcon />
                   </a>
                 )}

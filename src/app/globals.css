@@ -10,11 +10,11 @@
   --color-text: 17 24 39;
   --color-muted: 82 84 91;
   --color-accent: 37 99 235;
-  --color-green: 22 163 74;
+  --color-green: 21 128 61;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root:not(.dark) {
+  :root:not(.dark):not(.light) {
     color-scheme: dark;
     --color-bg: 13 17 23;
     --color-surface: 22 27 34;
@@ -41,6 +41,23 @@ html {
   scroll-behavior: smooth;
   background-color: rgb(var(--color-bg));
   color: rgb(var(--color-text));
+}
+
+/* Keep headings clear of the fixed nav, which wraps to two rows on phones. */
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+@media (min-width: 640px) {
+  section[id] {
+    scroll-margin-top: 3.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 ::selection {

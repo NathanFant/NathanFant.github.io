@@ -3,7 +3,9 @@ import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import ThemeOverride from "@/components/ThemeOverride";
 
-const title = "// Nathan Fant";
+const title = "Nathan Fant | AI automation and solutions engineering";
+const description =
+  "Nathan Fant designs AI agents and business automations. Looking for AI automation, solutions and implementation engineering roles. Benton, Arkansas, open to remote.";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -19,15 +21,14 @@ const mono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: title,
-  description:
-    "Full-Stack Engineer and Quality Engineer specializing in TypeScript, React, Python, Playwright, and Vitest. OSS contributor. Hack Reactor 2025.",
+  description,
   icons: {
-    icon: "/nf_logo.png",
+    icon: "/nf_logo_black.png",
   },
   openGraph: {
     title: title,
-    description: "Building full-stack systems and fixing real bugs in production codebases with proper test coverage.",
-    url: "https://nathanfant.dev",
+    description,
+    url: "https://nathanfant.vercel.app",
     siteName: "Nathan Fant",
   },
 };

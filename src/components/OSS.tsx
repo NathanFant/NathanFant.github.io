@@ -1,39 +1,35 @@
 const contributions = [
   {
-    repo: "OpenClaw",
-    url: "https://github.com/openclaw/openclaw",
-    period: "Feb 2026 – present",
-    description: "TypeScript/Node.js CLI tool · ~130 tests · GitHub Actions CI",
-    bullets: [
-      "Diagnosed and fixed a Windows-flaky CI test caused by a timing-sensitive yieldMs dependency — test now passes consistently cross-platform",
-      "Fixed false-positive gateway conflict detection: scanner incorrectly flagged macOS app and node host as competing gateways — added constants + ignore-list with 2 regression tests (134 total pass)",
-      "Fixed UTC timestamp display bug in gateway console — replaced inline toISOString() calls with existing helper; added integration test, 45 logging tests pass",
-      "Fixed macOS uninstall leaving orphaned LaunchAgent plist — added bootoutLaunchAgentByLabel(), 4 unit tests covering edge cases",
-    ],
-    tags: ["TypeScript", "Node.js", "Vitest", "pnpm", "GitHub Actions"],
-  },
-  {
     repo: "Cosmos",
     url: "https://github.com/Cosmos-Find-me/cosmos-find-me",
-    period: "Jan 2026 – present",
-    description: "Next.js 15 / TypeScript / Supabase · 11 stars · 5 contributors",
+    period: "2026",
+    description: "Career exploration platform · Next.js 15 / TypeScript / Supabase",
     bullets: [
-      "Built automated test user seeding via idempotent SQL migration — eliminated manual Supabase dashboard step; E2E setup reduced to a single command (289 tests passing)",
-      "Reduced pre-commit hook time from several minutes → ~1.5s by introducing lint-staged; full suite still runs in CI on every PR",
-      "Rewrote AI profile extraction prompt and added calculateProfileQuality() scoring (0–100) to reject generic extractions below threshold — fixed silent onboarding failures",
-      "Built profile validation utility + manual entry fallback form with 24 unit tests, 0 TypeScript errors",
+      "Cut the pre-commit hook from several minutes to about 1.5 seconds by checking only staged files. The full suite moved to CI",
+      "Automated test user setup with one SQL migration, replacing manual steps in the Supabase dashboard",
+      "Replaced raw database errors at login with messages a user can act on",
     ],
-    tags: ["Next.js 15", "TypeScript", "Vitest", "Playwright", "Supabase", "GitHub Actions"],
+    tags: ["Next.js 15", "TypeScript", "Supabase", "GitHub Actions"],
+  },
+  {
+    repo: "OpenClaw",
+    url: "https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3ANathanFant",
+    period: "Feb 2026",
+    description: "Personal AI assistant · TypeScript / Node.js",
+    bullets: [
+      "Diagnosed four bugs and submitted a pull request with tests for each: a flaky Windows test, a false gateway conflict warning, wrong console timestamps, and a file left behind by the macOS uninstall",
+    ],
+    tags: ["TypeScript", "Node.js", "Vitest"],
   },
 ];
 
 export default function OSS() {
   return (
     <section id="oss" className="section border-t border-border">
-      <p className="section-label">// open source</p>
-      <h2 className="section-heading">Production contributions</h2>
+      <p className="section-label">{"// open source"}</p>
+      <h2 className="section-heading">Open source work</h2>
       <p className="text-muted -mt-6 mb-10 max-w-xl leading-relaxed text-sm">
-        Contributions to real codebases — not toy projects. Every fix ships with regression tests.
+        Work in codebases other people run and review.
       </p>
       <div className="space-y-8">
         {contributions.map((c) => (
@@ -48,7 +44,7 @@ export default function OSS() {
             <ul className="space-y-2 mb-5">
               {c.bullets.map((b, i) => (
                 <li key={i} className="flex gap-3 text-sm text-muted leading-relaxed">
-                  <span className="text-green mt-0.5 shrink-0">▸</span>
+                  <span className="text-green mt-0.5 shrink-0" aria-hidden="true">▸</span>
                   <span>{b}</span>
                 </li>
               ))}

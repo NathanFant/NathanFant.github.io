@@ -8,6 +8,7 @@ export default function ThemeOverride() {
 
   useEffect(() => {
     const html = document.documentElement;
+    html.classList.toggle('light', pathname.startsWith('/light'));
     if (pathname.startsWith('/dark')) {
       html.classList.add('dark');
     } else if (pathname.startsWith('/light')) {

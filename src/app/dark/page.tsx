@@ -1,7 +1,8 @@
 import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
-import OSS from "@/components/OSS";
+import Work from "@/components/Work";
 import Projects from "@/components/Projects";
+import OSS from "@/components/OSS";
 import Skills from "@/components/Skills";
 import Contact from "@/components/Contact";
 
@@ -11,8 +12,9 @@ export default function DarkHome() {
       <Nav />
       <main>
         <Hero />
-        <OSS />
+        <Work />
         <Projects />
+        <OSS />
         <Skills />
         <Contact />
       </main>
