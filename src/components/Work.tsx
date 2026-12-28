@@ -1,6 +1,7 @@
 const systems = [
   {
     name: "AI lead agent",
+    demo: "/demo/lead-agent",
     status: "Went live December 2026",
     description: "Turns each new lead into a priced briefing in Discord, where my partner and I worked.",
     bullets: [
@@ -41,6 +42,9 @@ export default function Work() {
               <span className="font-mono text-xs text-muted sm:whitespace-nowrap sm:pt-1">{s.status}</span>
             </div>
             <p className="text-sm text-muted leading-relaxed mb-4">{s.description}</p>
+            {s.demo && (
+              <a href={s.demo} className="link inline-block font-mono text-sm mb-4">Try the demo &rarr;</a>
+            )}
             <ul className="space-y-2 mb-5">
               {s.bullets.map((b) => (
                 <li key={b} className="flex gap-3 text-sm text-muted leading-relaxed">
